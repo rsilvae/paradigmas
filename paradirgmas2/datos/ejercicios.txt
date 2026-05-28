@@ -1,0 +1,7 @@
+701;Press de Banca;Fuerza;Intermedio;15;Bajar barra al pecho y subir con fuerza;1;Juan Perez
+702;Sentadillas;Fuerza;Intermedio;12;Bajar cadera con espalda recta;0;Ninguno
+703;Peso Muerto;Fuerza;Intermedio;10;Levantar carga desde el suelo;0;Ninguno
+501;Trote en Cinta;Cardio;Basico;20;Correr a ritmo constante;0;Ninguno
+502;Burpees;Cardio;Avanzado;18;Ejecutar salto y plancha de forma continua;0;Ninguno
+503;Jumping Jacks;Cardio;Intermedio;8;Abrir y cerrar piernas y brazos de forma coordinada;0;Ninguno
+504;Sprint;Cardio;Alto rendimiento;6;Carrera explosiva de alta intensidad;0;Ninguno
